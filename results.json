@@ -1,0 +1,668 @@
+{
+  "engine": "custom Python finite-state explorer; not TLC",
+  "schema_version": 1,
+  "scheduler": [
+    {
+      "result": "complete_pass",
+      "quotas": [
+        1,
+        1,
+        1
+      ],
+      "period": 5,
+      "plan_candidates": 6,
+      "states": 203,
+      "labelled_transitions": 2448,
+      "unique_edges": 792,
+      "rejected_replan_proposals": 606,
+      "no_deadlocks": true,
+      "no_cycle_omitting_quota": {
+        "0": true,
+        "1": true,
+        "2": true
+      },
+      "witnesses": {
+        "completed_goals": [
+          0,
+          1,
+          2
+        ],
+        "replanned": true,
+        "buffer_used": true,
+        "partial_work": false,
+        "exact_deadline": true,
+        "activation_phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "result": "complete_pass",
+      "quotas": [
+        2,
+        1,
+        1
+      ],
+      "period": 6,
+      "plan_candidates": 12,
+      "states": 1000,
+      "labelled_transitions": 18592,
+      "unique_edges": 5734,
+      "rejected_replan_proposals": 7352,
+      "no_deadlocks": true,
+      "no_cycle_omitting_quota": {
+        "0": true,
+        "1": true,
+        "2": true
+      },
+      "witnesses": {
+        "completed_goals": [
+          0,
+          1,
+          2
+        ],
+        "replanned": true,
+        "buffer_used": true,
+        "partial_work": true,
+        "exact_deadline": true,
+        "activation_phases": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "result": "complete_pass",
+      "quotas": [
+        1,
+        1,
+        1
+      ],
+      "period": 6,
+      "plan_candidates": 24,
+      "states": 1998,
+      "labelled_transitions": 75456,
+      "unique_edges": 31842,
+      "rejected_replan_proposals": 29088,
+      "no_deadlocks": true,
+      "no_cycle_omitting_quota": {
+        "0": true,
+        "1": true,
+        "2": true
+      },
+      "witnesses": {
+        "completed_goals": [
+          0,
+          1,
+          2
+        ],
+        "replanned": true,
+        "buffer_used": true,
+        "partial_work": false,
+        "exact_deadline": true,
+        "activation_phases": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  ],
+  "scheduler_mutations": [
+    {
+      "result": "counterexample",
+      "mutation": "urgent_steals_reservation",
+      "quotas": [
+        1,
+        1,
+        1
+      ],
+      "period": 5,
+      "states_visited": 1193,
+      "transitions": 6193,
+      "property": "full_quota_before_unchanged_deadline",
+      "trace": {
+        "initial_phase": 0,
+        "initial_plan": [
+          0,
+          1,
+          2,
+          -2,
+          -1
+        ],
+        "initial_ages": [
+          0,
+          0,
+          0
+        ],
+        "events": [
+          {
+            "slot_phase": 0,
+            "plan": [
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": 0,
+            "served": 0,
+            "quota_completed": 0,
+            "ages_after": [
+              0,
+              1,
+              1
+            ],
+            "partial_after": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 1,
+            "plan": [
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": 1,
+            "served": 1,
+            "quota_completed": 1,
+            "ages_after": [
+              1,
+              0,
+              2
+            ],
+            "partial_after": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 2,
+            "plan": [
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": 0,
+            "reserved_owner": 2,
+            "served": 0,
+            "quota_completed": 0,
+            "ages_after": [
+              0,
+              1,
+              3
+            ],
+            "partial_after": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 3,
+            "plan": [
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": -2,
+            "served": -1,
+            "quota_completed": -1,
+            "ages_after": [
+              1,
+              2,
+              4
+            ],
+            "partial_after": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 4,
+            "plan": [
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": -1,
+            "served": -1,
+            "quota_completed": -1,
+            "ages_after": [
+              2,
+              3,
+              5
+            ],
+            "partial_after": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "violating_ages": [
+          2,
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "result": "counterexample",
+      "mutation": "weekly_totals_only",
+      "quotas": [
+        1,
+        1,
+        1
+      ],
+      "period": 5,
+      "states_visited": 689,
+      "transitions": 8473,
+      "property": "full_quota_before_unchanged_deadline",
+      "trace": {
+        "initial_phase": 0,
+        "initial_plan": [
+          0,
+          1,
+          2,
+          -2,
+          -1
+        ],
+        "initial_ages": [
+          0,
+          0,
+          0
+        ],
+        "events": [
+          {
+            "slot_phase": 0,
+            "plan": [
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": 0,
+            "served": 0,
+            "quota_completed": 0,
+            "ages_after": [
+              0,
+              1,
+              1
+            ],
+            "partial_after": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 1,
+            "plan": [
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": 1,
+            "served": 1,
+            "quota_completed": 1,
+            "ages_after": [
+              1,
+              0,
+              2
+            ],
+            "partial_after": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 2,
+            "plan": [
+              0,
+              2,
+              1,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": 1,
+            "served": 1,
+            "quota_completed": 1,
+            "ages_after": [
+              2,
+              0,
+              3
+            ],
+            "partial_after": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 3,
+            "plan": [
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": -2,
+            "served": -1,
+            "quota_completed": -1,
+            "ages_after": [
+              3,
+              1,
+              4
+            ],
+            "partial_after": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 4,
+            "plan": [
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": -1,
+            "served": -1,
+            "quota_completed": -1,
+            "ages_after": [
+              4,
+              2,
+              5
+            ],
+            "partial_after": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "violating_ages": [
+          4,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "result": "counterexample",
+      "mutation": "partial_work_resets_clock",
+      "quotas": [
+        2,
+        1,
+        1
+      ],
+      "period": 6,
+      "states_visited": 1128,
+      "transitions": 18737,
+      "property": "full_quota_before_unchanged_deadline",
+      "trace": {
+        "initial_phase": 0,
+        "initial_plan": [
+          0,
+          0,
+          1,
+          2,
+          -2,
+          -1
+        ],
+        "initial_ages": [
+          0,
+          0,
+          0
+        ],
+        "events": [
+          {
+            "slot_phase": 0,
+            "plan": [
+              0,
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": 0,
+            "served": 0,
+            "quota_completed": -1,
+            "ages_after": [
+              1,
+              1,
+              1
+            ],
+            "partial_after": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 1,
+            "plan": [
+              0,
+              1,
+              0,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": 1,
+            "served": 1,
+            "quota_completed": 1,
+            "ages_after": [
+              2,
+              0,
+              2
+            ],
+            "partial_after": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 2,
+            "plan": [
+              0,
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": 1,
+            "served": 1,
+            "quota_completed": 1,
+            "ages_after": [
+              3,
+              0,
+              3
+            ],
+            "partial_after": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 3,
+            "plan": [
+              0,
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": 2,
+            "served": 2,
+            "quota_completed": 2,
+            "ages_after": [
+              4,
+              1,
+              0
+            ],
+            "partial_after": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 4,
+            "plan": [
+              0,
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": -2,
+            "served": -1,
+            "quota_completed": -1,
+            "ages_after": [
+              5,
+              2,
+              1
+            ],
+            "partial_after": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "slot_phase": 5,
+            "plan": [
+              0,
+              0,
+              1,
+              2,
+              -2,
+              -1
+            ],
+            "urgent": -1,
+            "reserved_owner": -1,
+            "served": -1,
+            "quota_completed": -1,
+            "ages_after": [
+              6,
+              3,
+              2
+            ],
+            "partial_after": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "violating_ages": [
+          6,
+          3,
+          2
+        ]
+      }
+    }
+  ],
+  "disturbances": {
+    "result": "pass",
+    "scenarios": 100,
+    "coverage": [
+      "block/unblock",
+      "reminders",
+      "temporary_borrowing",
+      "unchanged_goals_serviced",
+      "pause/resume_history",
+      "capacity_loss",
+      "missed_deadlines_recorded",
+      "blocked_admission"
+    ]
+  },
+  "disturbance_mutations": [
+    {
+      "mutation": "borrow_transfers_ownership",
+      "detected": true,
+      "counterexample": "Block goal 0; lend its slot; future plan owner changes."
+    },
+    {
+      "mutation": "pause_erases_breaches",
+      "detected": true,
+      "counterexample": "Miss goal 0's deadline while blocked; pause; its breach disappears."
+    },
+    {
+      "mutation": "reminder_resets_block_clock",
+      "detected": true,
+      "counterexample": "Remind each slot; block lasts 8 slots, B=3; no decision is created."
+    }
+  ],
+  "admission": {
+    "result": "pass",
+    "candidate_plans": 6,
+    "accepted": 1,
+    "rejected": 5,
+    "existing_reservations_unchanged": true,
+    "extra_goal_rejected_without_capacity": true
+  },
+  "limitations": [
+    "Three goals, Q in {1,2}, periods of 5 or 6 abstract slots.",
+    "Scheduler graph assumes goals continuously ready and declared capacity available.",
+    "Every graph transition advances one slot; at most one plan change per slot.",
+    "Blockage and availability loss tested in bounded scenarios, not one exhaustive combined graph.",
+    "No full project lifecycle, E/strategy revisions, late fact corrections, DST or app persistence.",
+    "Custom checker is not independently certified; mutation checks are sensitivity checks.",
+    "No theorem for the production 336-slot cycle or arbitrary quotas/goals."
+  ]
+}
