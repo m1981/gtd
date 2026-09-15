@@ -1,7 +1,25 @@
 # START TUTAJ — przekazanie projektu GTD
 Data przygotowania: 2026-09-14.
 
-## Aktualny stan — wykonana iteracja v0.10, 2026-09-15
+## Aktualny stan — przegląd polityki po v0.10, 2026-09-15
+
+Wykonano [tabelę kosztów i operacji łączonych](gtd-polityka-administracji-v1.md):
+reguły zatwierdzone, zachowanie modeli i konkretne rekomendacje P1–P3 są rozdzielone.
+Sprawdzono ślady wyników v0.8–v0.10 oraz zgodność skrótów ich źródeł. Nie uruchamiano
+ponownie modeli i nie ogłaszamy nowych wyników weryfikacji.
+
+Istotna otwarta kwestia: v0.10 przenosi płatność do późniejszego zamknięcia sprawy.
+Dwie jednostki kosztu nie rozstrzygają zgodności tego protokołu z zakazem częściowego
+rozliczania w U6. Pozostaje eksperymentem, nie automatycznie przyjętą polityką v1.
+
+Następny krok techniczny: [niezależna weryfikacja pojedynczych spraw i kolejki](gtd-plan-niezaleznej-weryfikacji-v1.md),
+bez dziedziczenia obecnego silnika i bez zakładania akceptacji P1–P3. Plan jest gotowy;
+narzędzie nie zostało jeszcze wybrane ani uruchomione. Etap 2 ma materiał decyzyjny,
+ale polityka nie jest w pełni zatwierdzona. [ROADMAP.md](ROADMAP.md) wskazuje resztę prac.
+
+Kod pisz po angielsku, dokumentację po polsku. Najnowszy wykonany model to nadal v0.10.
+
+## Historia — wykonana iteracja v0.10, 2026-09-15
 
 Wykonano pakiet naprawy globalnego konfliktu pojemności i sprawy celu. Dwa
 rzeczywiste sloty ADMIN opłacają dwie sprawy; obie zamykają się razem. Przygotowanie
@@ -14,9 +32,9 @@ Protokół oraz koszt przerwanej próby pozostają jawnymi założeniami modelu.
   (1815 kroków) i 5 przypadków granicznych; wykryto 5 mutacji.
 - Odtworzony pełny wynik v0.9 jest identyczny; starsze źródła i wyniki zachowano.
 
-Następny krok: tabela polityki kosztów i zakresu operacji łączonych, rozdzielająca
-zaakceptowane reguły od założeń próby, oraz ograniczenie zakresu v1 przed niezależną
-weryfikacją. [ROADMAP.md](ROADMAP.md) opisuje pozostałe etapy. Rdzeń, trwały zapis,
+Wskazany wtedy przegląd polityki wykonano w dokumencie powyżej, wraz z propozycją
+ograniczenia pierwszego rdzenia i planem niezależnej weryfikacji. Nowe rekomendacje
+nie mają statusu zatwierdzonych U1–U7. [ROADMAP.md](ROADMAP.md) opisuje pozostałe etapy. Rdzeń, trwały zapis,
 interfejs i pilotaż nadal są przed nami. Nie ma pełnego dowodu ani wyniku TLC.
 
 Kod pisz po angielsku, dokumentację po polsku.

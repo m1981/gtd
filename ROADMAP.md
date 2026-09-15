@@ -1,6 +1,6 @@
 # GTD — roadmapa i bramka do produktu
 
-Aktualizacja: 2026-09-15, po v0.10. Źródło zaakceptowanych reguł: [U1–U7](gtd-ustalenia-v1-2026-09-15.md). Aktualny model: [v0.10](README-v0-10.md).
+Aktualizacja: 2026-09-15, po przeglądzie polityki v0.8–v0.10. Źródło zaakceptowanych reguł: [U1–U7](gtd-ustalenia-v1-2026-09-15.md). Aktualny model: [v0.10](README-v0-10.md).
 
 ## Co już wykonano
 
@@ -13,6 +13,7 @@ Aktualizacja: 2026-09-15, po v0.10. Źródło zaakceptowanych reguł: [U1–U7](
 | Zmiana zakresu, wersjonowanie i raport sukcesów | Wykonany wariant modelu v0.8, także przy zaległości i zawieszeniu. Protokół płatnej edycji przed odpowiedzią jest jawnym założeniem próby. |
 | Ograniczone odnowienie blokady | Wykonane w v0.9: podstawa, reakcja, warunki wyjścia/końca i współdziałanie z E, z zachowaniem historii. Sprawdzenia ograniczone do opisanych konfiguracji. |
 | Powiązana naprawa pojemności i sprawy celu | Wykonana w v0.10: dwie płatności ADMIN, atomowe zamknięcie obu spraw, unieważnianie nieaktualnej propozycji. Protokół i koszt przerwania są założeniami próby. |
+| Polityka kosztów i granice operacji | [Przegląd wykonany](gtd-polityka-administracji-v1.md); rekomendacje P1–P3 czekają na wybór. Ujawniono niejednoznaczność między rozliczaniem pakietu v0.10 a U6. |
 | Odtwarzalność | Dostępne źródła, wyniki, ślady błędów i instrukcje. Starsze wersje zachowane. |
 
 ## Co jeszcze przed nami
@@ -20,8 +21,8 @@ Aktualizacja: 2026-09-15, po v0.10. Źródło zaakceptowanych reguł: [U1–U7](
 | Etap | Konkretna pozostała praca | Warunek zakończenia |
 | --- | --- | --- |
 | 1. Semantyka blokad — wykonany model v0.9 | Ograniczone odnowienie i jego sprawdzenia są wykonane. Parametry i prognozowanie przyszłych reakcji nadal wymagają oceny w etapach 2–3. | Osiągnięto wykonywalne przejścia i ograniczone sprawdzenia W5/W6 bez zerowania historii; nie jest to pełny dowód procesu. |
-| 2. Domknięcie polityki administracji i konfliktów | Powiązana naprawa wykonana w ograniczonym v0.10. Pozostają: domknięcie polityki kosztu nieudanej/przerwanej obsługi, zakres łączenia edycji z decyzją i decyzja o granicach zmiany Q/planu w v1. | Rozdzielenie zaakceptowanej polityki od technicznych założeń i przetestowanie wybranych ścieżek naprawy. |
-| 3. Weryfikacja przed rdzeniem produktu | Parametry docelowe i granice zastosowania modelu, niezależne sprawdzenie kluczowych własności wybranym narzędziem, przegląd pozostałych luk W1–W8. | Jawny raport, co jest gwarantowane, pod jakimi założeniami i co pozostaje ryzykiem. Sam wzrost liczby scenariuszy nie zamyka etapu. |
+| 2. Domknięcie polityki administracji i konfliktów | Wykonane modele i tabela polityki. Pozostaje wybór P1–P3 oraz granic Q/planu; propozycja pierwszego rdzenia jest zapisana, ale niezatwierdzona. | Rozdzielenie i ograniczone testy wykonane. Zakończenie wymaga jeszcze jawnego wyboru polityki oraz sprawdzenia zmian wynikających z wyboru. |
+| 3. Weryfikacja przed rdzeniem produktu | [Plan pierwszego niezależnego sprawdzenia gotowy](gtd-plan-niezaleznej-weryfikacji-v1.md): pojedyncze sprawy i kolejka. Pozostają wykonanie odrębnym narzędziem, parametry docelowe i dalsze luki W1–W8. | Jawny raport, co jest gwarantowane, pod jakimi założeniami i co pozostaje ryzykiem. Sam wzrost liczby scenariuszy nie zamyka etapu. |
 | 4. Rdzeń aplikacji | Model danych i wykonywalne operacje produktu, walidacja, testy integracyjne. | Działający rdzeń realizujący zaakceptowaną specyfikację. Obecne skrypty weryfikacyjne nie są tym rdzeniem. |
 | 5. Trwały zapis i korekty | Zachowanie historii, poprawki faktów z audytem, transakcje, restart/odtwarzanie, czas rzeczywisty i kalendarz. | Sprawdzone zachowanie przy awarii, ponowieniu operacji i korekcie danych. Specyfikację tego etapu należy przygotować przed jego implementacją. |
 | 6. Interfejs | Cele, projekty, działania, plan, rejestracja wyników, jedna sprawa na cel, przeglądy i raport wersji. | Użytkownik przechodzi codzienny proces bez znajomości szczegółów modelu. |
@@ -35,4 +36,4 @@ Etapy rdzenia i zapisu będą wymagały wspólnego projektu danych; tabela pokaz
 
 Nie podajemy procentu ukończenia: zbudowany model i przyszła aplikacja mają różny zakres, a czas implementacji nie został oszacowany.
 
-**Najbliższy krok:** domknąć etap 2 konkretną tabelą polityki kosztów nieudanej/przerwanej obsługi i zakresu operacji łączonych. Wskazać oddzielnie reguły zaakceptowane i założenia prób v0.8–v0.10; ograniczyć zakres v1 przed niezależną weryfikacją w etapie 3. Nie traktować kolejnych scenariuszy jako zamiennika tej weryfikacji.
+**Najbliższy krok techniczny:** wykonać plan niezależnej weryfikacji uzgodnionej semantyki pojedynczych spraw i wyboru kolejki (N1–N8), z odrębnym zapisem przejść i narzędziem. Nie zależy to od wyboru nowych rekomendacji P1–P3. Równolegle do dalszej pracy technicznej pozostaje decyzja produktowa o kosztach i operacjach łączonych; nie uznajemy jej za podjętą przez samo polecenie przygotowania analizy.
