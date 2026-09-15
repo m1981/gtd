@@ -1,7 +1,24 @@
 # START TUTAJ — przekazanie projektu GTD
 Data przygotowania: 2026-09-14.
 
-## Aktualny stan — przegląd polityki po v0.10, 2026-09-15
+## Aktualny stan — potrzeby użytkownika w kontekście ADHD, 2026-09-15
+
+Zapisano [wstępne rozpoznanie doświadczeń i potrzeb](gtd-potrzeby-uzytkownika-adhd-v1.md),
+zaakceptowane przez użytkownika jako trafny punkt wyjścia. Użytkownik potwierdził
+pętlę unikania, trudność rozpoczęcia i pozostałe opisane trudności. Dokument rozdziela
+relację użytkownika, interpretację przez pryzmat Barkleya i „ADHD 2.0” oraz hipotezy
+funkcji do sprawdzenia. Nie jest diagnozą ani wynikiem testu użyteczności.
+
+Najbliższy krok badawczy: powrót po gorszym tygodniu i opracowanie jednej lakonicznej
+notatki. Badamy wysiłek rozpoczęcia, liczbę decyzji i odzyskanie kontekstu. Nie trzeba
+czekać na aplikację ani wymagać od użytkownika uporządkowania całego inboxu.
+Plan niezależnej weryfikacji reguł nadal obowiązuje jako osobny tor pracy.
+
+Nowe rozpoznanie nie zmienia U1–U7 ani nie zatwierdza P1–P3. Najnowszym wykonanym
+modelem pozostaje v0.10; nie wykonano nowych testów modelu ani próby z użytkownikiem.
+Kod pisz po angielsku, dokumentację po polsku.
+
+## Historia — przegląd polityki po v0.10, 2026-09-15
 
 Wykonano [tabelę kosztów i operacji łączonych](gtd-polityka-administracji-v1.md):
 reguły zatwierdzone, zachowanie modeli i konkretne rekomendacje P1–P3 są rozdzielone.
