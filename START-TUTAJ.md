@@ -1,6 +1,114 @@
 # START TUTAJ — przekazanie projektu GTD
 Data przygotowania: 2026-09-14.
 
+## Aktualny stan — wykonana iteracja v0.8, 2026-09-15
+
+Wykonano zmianę zakresu i wersji kryterium, także przy zaległości, blokadzie
+i zawieszeniu. Raport sukcesów przypisuje dowód tylko do właściwej wersji.
+Edycja nie usuwa historii i sama nie zamyka sprawy. Protokół edycji i jego koszt
+są jawnie opisanym wariantem próby, nie dodatkową akceptacją polityki produktu.
+
+- [Uruchomienie v0.8](README-v0-8.md), kod: `check_model_v0_8.py`.
+- [Tabela v0.8](gtd-tabela-przejsc-v0-8.md), [raport v0.8](gtd-raport-weryfikacji-v0-8.md), wyniki: `results-v0-8.json`.
+- Przeszły 143 nowe scenariusze, 312 scenariuszy regresji na nowym modelu,
+  2425 przebiegów drzewa edycji/odpowiedzi i 3 przypadki graniczne. Wykryto
+  6 mutacji. Nie jest to pełny graf ani niezależny dowód.
+
+Pełny stan prac i pozostałe etapy są w [ROADMAP.md](ROADMAP.md).
+Następny krok: ograniczone odnowienie blokady z podstawą i terminem, bez zerowania
+całego czasu oczekiwania, historii postępu i naruszeń. Rdzeń aplikacji, trwały
+zapis, interfejs i pilotaż nadal są przed nami; bramka do produktu nie jest spełniona.
+
+Kod pisz po angielsku, dokumentację po polsku. Wcześniejsze źródła i wyniki
+zachowano; nowy model korzysta z ich niezmienionych modułów.
+
+## Historia — wykonana iteracja v0.7, 2026-09-15
+
+Wykonano zawieszenie → przegląd → wznowienie tego samego celu. Model zachowuje
+historię i stare przydziały, otwiera terminowy przegląd i sprawdza pojemność przed
+utworzeniem nowego przydziału. Brak odpowiedzi nie zmienia samoczynnie statusu.
+
+- [Uruchomienie v0.7](README-v0-7.md), kod: `check_model_v0_7.py`.
+- [Tabela v0.7](gtd-tabela-przejsc-v0-7.md), [raport v0.7](gtd-raport-weryfikacji-v0-7.md), wyniki: `results-v0-7.json`.
+- Przeszły 143 nowe scenariusze, 169 scenariuszy regresji v0.6 na nowym modelu,
+  125 przebiegów drzewa odpowiedzi i 4 przypadki graniczne historii; wykryto
+  5 mutacji. To ograniczone sprawdzenia, nie pełny graf ani wynik TLC.
+
+Wskazany wówczas następny krok — zmianę zakresu i wersji kryterium, również przy
+zaległości i zawieszeniu — wykonano w v0.8 z ochroną historii sukcesu W8. Raport opisuje także
+koszt naprawy globalnego konfliktu przed wznowieniem i pozostałe ograniczenia.
+Rdzeń produktu, trwały zapis, interfejs i pilotaż pozostają nierozpoczęte;
+bramka do implementacji produktu nadal nie jest spełniona.
+
+Kod pisz po angielsku, dokumentację po polsku. Wcześniejsze modele i wyniki są
+historyczne i zachowane; nowy model korzysta z ich niezmienionych modułów.
+
+## Historia — wykonana iteracja v0.6, 2026-09-15
+
+Wykonano dostosowanie wspólnego modelu do zatwierdzonych U1–U7: grupowanie
+przyczyn, odpowiedź w jednym slocie ADMIN, cztery wyniki decyzji i możliwość
+wyboru późniejszej sprawy bez usuwania wcześniejszych terminów i naruszeń.
+
+- [Uruchomienie v0.6](README-v0-6.md), kod: `check_model_v0_6.py`.
+- [Tabela v0.6](gtd-tabela-przejsc-v0-6.md): wykonywalne reguły i jawne założenia.
+- [Raport v0.6](gtd-raport-weryfikacji-v0-6.md), wyniki: `results-v0-6.json`.
+- Przeszło 169 scenariuszy, 1545 przebiegów prefiksowych, 1523 przebiegi wyborów
+  odpowiedzi i sprawdzenia planera/granic; wykryto 10 mutacji. Są to ograniczone
+  sprawdzenia, nie pełny graf wspólnego modelu ani dowód dla 336 slotów.
+
+Zakres i U1–U7 są zatwierdzone; wspólny model został zaktualizowany i sprawdzony
+w zakresie raportu. Rdzeń aplikacji, trwały zapis, interfejs i pilotaż pozostają
+nierozpoczęte. Bramka do implementacji produktu nadal nie jest spełniona.
+Wskazany wtedy następny krok — zawieszenie → przegląd → wznowienie tego samego
+celu — wykonano w v0.7 opisanej powyżej. Pozostałe ograniczenia
+oraz potrzebę niezależnej weryfikacji opisuje raport.
+
+Kod pisz po angielsku, dokumentację po polsku. Historyczne pliki v0.4/v0.5
+i ich wyniki zachowano; v0.6 korzysta z wcześniejszych modułów jako zależności.
+
+## Zatwierdzone zasady — dwie akceptacje z 2026-09-15
+
+Użytkownik zatwierdził uproszczone zasady zaległości, wykonania i rozstrzygania
+decyzji. Obowiązujący zapis znajduje się w
+[ustaleniach v1 z 2026-09-15](gtd-ustalenia-v1-2026-09-15.md).
+Przeczytaj go po kontrakcie W1–W8, przed interpretowaniem roboczych założeń v0.5.
+
+Zatwierdzono: jeden otwarty przydział i najwyżej jedną otwartą sprawę na cel,
+brak narastania Q za minione cykle, pracę z wynikiem oddzieloną od postępu
+i sukcesu, cztery wyniki decyzji, łączenie przyczyn bez przesuwania wcześniejszego
+terminu, jeden stały slot administracyjny na rozstrzygnięcie oraz osobną sprawę
+globalnego konfliktu pojemności. Szczegółowy zakres akceptacji i pozostałe
+niewiadome są w powyższym dokumencie; nie zatwierdzono zbiorczo całych D1–D5.
+
+W drugiej akceptacji tego samego dnia zatwierdzono U7: kolejność według terminów
+jest zaleceniem, użytkownik może obsłużyć inną sprawę. Pominięcie i przypomnienie
+nie zmieniają terminu ani nie zamykają sprawy. Blokowane są tylko działania
+zależne od nierozstrzygniętej decyzji; globalny konflikt pojemności nadal blokuje
+nowe zobowiązania. Zaległości pozostają widoczne i wracają w przeglądzie.
+
+Model i wyniki v0.5 opisują wcześniejszą semantykę: osobne sprawy dla
+poszczególnych przyczyn, częściowo rozliczany koszt 1/2 i obowiązkową obsługę
+pierwszej sprawy EDF. Sama akceptacja nie była wynikiem nowej weryfikacji.
+Późniejsze wykonanie v0.6 i jego ograniczony zakres opisano powyżej.
+
+## Historia — wykonana iteracja v0.5 z 2026-09-14
+
+Wykonano wspólny model i ograniczone sprawdzenia opisane w `README-v0-5.md`,
+`gtd-tabela-przejsc-v0-5.md` oraz `gtd-raport-weryfikacji-v0-5.md`.
+Kod: `check_integrated_model.py`; wyniki: `results-v0-5.json`.
+Baza została odtworzona w `results-reproduced.json` i porównana bez rozbieżności.
+Kod nowej iteracji jest po angielsku, dokumentacja po polsku.
+
+Przeszło 50 scenariuszy, 1535 prefiksowych przebiegów oraz dodatkowe sprawdzenia
+integracji planera; wykryto 7 nowych mutacji. Nie jest to pełne przeszukanie
+wspólnego grafu. TLC nie uruchomiono: brak lokalnego środowiska Java.
+Bramka do implementacji produktu pozostała otwarta. Wskazany wówczas następny krok
+dotyczył rozstrzygnięcia polityki zaległości i powiązanych decyzji; aktualizacja
+z 2026-09-15 powyżej opisuje późniejszą akceptację i dalszą pracę.
+
+Poniższa treść i `PROMPT-DO-NOWEJ-SESJI.txt` dokumentują wejście do już wykonanej
+iteracji v0.5. Nie należy ponownie traktować ich jako niewykonanego zlecenia.
+
 ## Cel przekazania
 Kontynuacja modelowania i systematycznej weryfikacji jednoosobowego narzędzia GTD z celami. Użytkownik zaakceptował zakres produktu v1. Nie budujemy jeszcze aplikacji; bieżącym zadaniem jest połączenie dotychczasowego planera ze stanami celów i kolejką decyzji.
 
