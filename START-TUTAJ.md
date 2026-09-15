@@ -1,7 +1,27 @@
 # START TUTAJ — przekazanie projektu GTD
 Data przygotowania: 2026-09-14.
 
-## Aktualny stan — wykonana iteracja v0.9, 2026-09-15
+## Aktualny stan — wykonana iteracja v0.10, 2026-09-15
+
+Wykonano pakiet naprawy globalnego konfliktu pojemności i sprawy celu. Dwa
+rzeczywiste sloty ADMIN opłacają dwie sprawy; obie zamykają się razem. Przygotowanie
+nie zmienia zobowiązań, a nieaktualny albo niewykonalny pakiet jest przerywany.
+Protokół oraz koszt przerwanej próby pozostają jawnymi założeniami modelu.
+
+- [Uruchomienie v0.10](README-v0-10.md), kod: `check_model_v0_10.py`.
+- [Tabela v0.10](gtd-tabela-przejsc-v0-10.md), [raport v0.10](gtd-raport-weryfikacji-v0-10.md), wyniki: `results-v0-10.json`.
+- Przeszło 121 nowych scenariuszy, 620 regresji, 405 przebiegów drzewa
+  (1815 kroków) i 5 przypadków granicznych; wykryto 5 mutacji.
+- Odtworzony pełny wynik v0.9 jest identyczny; starsze źródła i wyniki zachowano.
+
+Następny krok: tabela polityki kosztów i zakresu operacji łączonych, rozdzielająca
+zaakceptowane reguły od założeń próby, oraz ograniczenie zakresu v1 przed niezależną
+weryfikacją. [ROADMAP.md](ROADMAP.md) opisuje pozostałe etapy. Rdzeń, trwały zapis,
+interfejs i pilotaż nadal są przed nami. Nie ma pełnego dowodu ani wyniku TLC.
+
+Kod pisz po angielsku, dokumentację po polsku.
+
+## Historia — wykonana iteracja v0.9, 2026-09-15
 
 Wykonano ograniczone odnowienie blokady: jawna podstawa, reakcja, warunek wyjścia
 i koniec próby, bez zerowania całego oczekiwania, D i dat postępu. Odnowienie jest
@@ -14,9 +34,9 @@ globalnego konfliktu ani nie wykonuje zaległej pracy.
   416 przebiegów drzewa i 3 przypadki graniczne; wykryto 6 mutacji.
 - Ukończone materiały do v0.8 zapisano przed tą iteracją w commicie `4d79898`.
 
-Aktualne dalsze etapy są w [ROADMAP.md](ROADMAP.md). Najbliższy krok to kompletna
-operacja naprawy konfliktu pojemności powiązanego ze sprawą celu, z jawnym kosztem
-administracji i zachowaniem starych terminów. Nadal potrzebne są parametry
+Wskazaną wtedy naprawę konfliktu pojemności powiązanego ze sprawą celu wykonano
+w ograniczonym modelu v0.10, z jawnym kosztem i zachowaniem terminów.
+Aktualne dalsze etapy są w [ROADMAP.md](ROADMAP.md). Nadal potrzebne są parametry
 docelowe, niezależna weryfikacja, a potem rdzeń, zapis, interfejs i pilotaż.
 Nie jest to pełny dowód procesu ani gotowa aplikacja.
 

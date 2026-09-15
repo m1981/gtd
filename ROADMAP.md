@@ -1,6 +1,6 @@
 # GTD — roadmapa i bramka do produktu
 
-Aktualizacja: 2026-09-15, po v0.9. Źródło zaakceptowanych reguł: [U1–U7](gtd-ustalenia-v1-2026-09-15.md). Aktualny model: [v0.9](README-v0-9.md).
+Aktualizacja: 2026-09-15, po v0.10. Źródło zaakceptowanych reguł: [U1–U7](gtd-ustalenia-v1-2026-09-15.md). Aktualny model: [v0.10](README-v0-10.md).
 
 ## Co już wykonano
 
@@ -12,6 +12,7 @@ Aktualizacja: 2026-09-15, po v0.9. Źródło zaakceptowanych reguł: [U1–U7](g
 | Zawieszenie, przegląd, wznowienie tej samej tożsamości | Wykonane i sprawdzone w ograniczonym zakresie w v0.7. |
 | Zmiana zakresu, wersjonowanie i raport sukcesów | Wykonany wariant modelu v0.8, także przy zaległości i zawieszeniu. Protokół płatnej edycji przed odpowiedzią jest jawnym założeniem próby. |
 | Ograniczone odnowienie blokady | Wykonane w v0.9: podstawa, reakcja, warunki wyjścia/końca i współdziałanie z E, z zachowaniem historii. Sprawdzenia ograniczone do opisanych konfiguracji. |
+| Powiązana naprawa pojemności i sprawy celu | Wykonana w v0.10: dwie płatności ADMIN, atomowe zamknięcie obu spraw, unieważnianie nieaktualnej propozycji. Protokół i koszt przerwania są założeniami próby. |
 | Odtwarzalność | Dostępne źródła, wyniki, ślady błędów i instrukcje. Starsze wersje zachowane. |
 
 ## Co jeszcze przed nami
@@ -19,7 +20,7 @@ Aktualizacja: 2026-09-15, po v0.9. Źródło zaakceptowanych reguł: [U1–U7](g
 | Etap | Konkretna pozostała praca | Warunek zakończenia |
 | --- | --- | --- |
 | 1. Semantyka blokad — wykonany model v0.9 | Ograniczone odnowienie i jego sprawdzenia są wykonane. Parametry i prognozowanie przyszłych reakcji nadal wymagają oceny w etapach 2–3. | Osiągnięto wykonywalne przejścia i ograniczone sprawdzenia W5/W6 bez zerowania historii; nie jest to pełny dowód procesu. |
-| 2. Domknięcie polityki administracji i konfliktów | Koszt nieudanej/przerwanej obsługi; naprawa globalnego konfliktu powiązanego ze sprawą celu; możliwość połączenia edycji zakresu z dalszą decyzją; ogólniejsza zmiana Q/planu. | Rozdzielenie zaakceptowanej polityki od technicznych założeń i przetestowanie wybranych ścieżek naprawy. |
+| 2. Domknięcie polityki administracji i konfliktów | Powiązana naprawa wykonana w ograniczonym v0.10. Pozostają: domknięcie polityki kosztu nieudanej/przerwanej obsługi, zakres łączenia edycji z decyzją i decyzja o granicach zmiany Q/planu w v1. | Rozdzielenie zaakceptowanej polityki od technicznych założeń i przetestowanie wybranych ścieżek naprawy. |
 | 3. Weryfikacja przed rdzeniem produktu | Parametry docelowe i granice zastosowania modelu, niezależne sprawdzenie kluczowych własności wybranym narzędziem, przegląd pozostałych luk W1–W8. | Jawny raport, co jest gwarantowane, pod jakimi założeniami i co pozostaje ryzykiem. Sam wzrost liczby scenariuszy nie zamyka etapu. |
 | 4. Rdzeń aplikacji | Model danych i wykonywalne operacje produktu, walidacja, testy integracyjne. | Działający rdzeń realizujący zaakceptowaną specyfikację. Obecne skrypty weryfikacyjne nie są tym rdzeniem. |
 | 5. Trwały zapis i korekty | Zachowanie historii, poprawki faktów z audytem, transakcje, restart/odtwarzanie, czas rzeczywisty i kalendarz. | Sprawdzone zachowanie przy awarii, ponowieniu operacji i korekcie danych. Specyfikację tego etapu należy przygotować przed jego implementacją. |
@@ -34,4 +35,4 @@ Etapy rdzenia i zapisu będą wymagały wspólnego projektu danych; tabela pokaz
 
 Nie podajemy procentu ukończenia: zbudowany model i przyszła aplikacja mają różny zakres, a czas implementacji nie został oszacowany.
 
-**Najbliższy krok:** etap 2 — jedna kompletna operacja naprawy konfliktu pojemności powiązanego ze sprawą celu, z jawnym kosztem i zachowaniem terminów. Celem jest ograniczenie liczby administracyjnych kroków potrzebnych do rzeczywistej naprawy, bez ukrywania historii i budżetu.
+**Najbliższy krok:** domknąć etap 2 konkretną tabelą polityki kosztów nieudanej/przerwanej obsługi i zakresu operacji łączonych. Wskazać oddzielnie reguły zaakceptowane i założenia prób v0.8–v0.10; ograniczyć zakres v1 przed niezależną weryfikacją w etapie 3. Nie traktować kolejnych scenariuszy jako zamiennika tej weryfikacji.
