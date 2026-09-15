@@ -1,7 +1,29 @@
 # START TUTAJ — przekazanie projektu GTD
 Data przygotowania: 2026-09-14.
 
-## Aktualny stan — wykonana iteracja v0.8, 2026-09-15
+## Aktualny stan — wykonana iteracja v0.9, 2026-09-15
+
+Wykonano ograniczone odnowienie blokady: jawna podstawa, reakcja, warunek wyjścia
+i koniec próby, bez zerowania całego oczekiwania, D i dat postępu. Odnowienie jest
+wariantem „Kontynuuję” i pozostawia cel zablokowany. Nie naprawia automatycznie
+globalnego konfliktu ani nie wykonuje zaległej pracy.
+
+- [Uruchomienie v0.9](README-v0-9.md), kod: `check_model_v0_9.py`.
+- [Tabela v0.9](gtd-tabela-przejsc-v0-9.md), [raport v0.9](gtd-raport-weryfikacji-v0-9.md), wyniki: `results-v0-9.json`.
+- Przeszło 165 nowych scenariuszy, 455 scenariuszy regresji na nowym modelu,
+  416 przebiegów drzewa i 3 przypadki graniczne; wykryto 6 mutacji.
+- Ukończone materiały do v0.8 zapisano przed tą iteracją w commicie `4d79898`.
+
+Aktualne dalsze etapy są w [ROADMAP.md](ROADMAP.md). Najbliższy krok to kompletna
+operacja naprawy konfliktu pojemności powiązanego ze sprawą celu, z jawnym kosztem
+administracji i zachowaniem starych terminów. Nadal potrzebne są parametry
+docelowe, niezależna weryfikacja, a potem rdzeń, zapis, interfejs i pilotaż.
+Nie jest to pełny dowód procesu ani gotowa aplikacja.
+
+Kod pisz po angielsku, dokumentację po polsku. Wcześniejsze źródła i wyniki są
+zachowane, a nowe moduły korzystają z nich jako zależności.
+
+## Historia — wykonana iteracja v0.8, 2026-09-15
 
 Wykonano zmianę zakresu i wersji kryterium, także przy zaległości, blokadzie
 i zawieszeniu. Raport sukcesów przypisuje dowód tylko do właściwej wersji.
@@ -15,7 +37,7 @@ są jawnie opisanym wariantem próby, nie dodatkową akceptacją polityki produk
   6 mutacji. Nie jest to pełny graf ani niezależny dowód.
 
 Pełny stan prac i pozostałe etapy są w [ROADMAP.md](ROADMAP.md).
-Następny krok: ograniczone odnowienie blokady z podstawą i terminem, bez zerowania
+Wskazane wówczas ograniczone odnowienie blokady wykonano w v0.9 z zachowaniem
 całego czasu oczekiwania, historii postępu i naruszeń. Rdzeń aplikacji, trwały
 zapis, interfejs i pilotaż nadal są przed nami; bramka do produktu nie jest spełniona.
 
