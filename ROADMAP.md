@@ -1,6 +1,6 @@
 # GTD — roadmapa i bramka do produktu
 
-Aktualizacja: 2026-09-15, po zapisie potrzeb użytkownika w kontekście ADHD. Źródło zaakceptowanych reguł: [U1–U7](gtd-ustalenia-v1-2026-09-15.md). Aktualny model: [v0.10](README-v0-10.md).
+Aktualizacja: 2026-09-15, po pierwszym przykładzie wymagań karty wznowienia. Źródło zaakceptowanych reguł: [U1–U7](gtd-ustalenia-v1-2026-09-15.md). Aktualny model: [v0.10](README-v0-10.md).
 
 ## Co już wykonano
 
@@ -15,29 +15,42 @@ Aktualizacja: 2026-09-15, po zapisie potrzeb użytkownika w kontekście ADHD. Ź
 | Powiązana naprawa pojemności i sprawy celu | Wykonana w v0.10: dwie płatności ADMIN, atomowe zamknięcie obu spraw, unieważnianie nieaktualnej propozycji. Protokół i koszt przerwania są założeniami próby. |
 | Polityka kosztów i granice operacji | [Przegląd wykonany](gtd-polityka-administracji-v1.md); rekomendacje P1–P3 czekają na wybór. Ujawniono niejednoznaczność między rozliczaniem pakietu v0.10 a U6. |
 | Potrzeby użytkownika i koszt poznawczy | [Wstępne rozpoznanie zaakceptowane](gtd-potrzeby-uzytkownika-adhd-v1.md): unikanie, trudność rozpoczęcia, nadmiar decyzji, utrata kontekstu i brak widocznego domknięcia. Funkcje pozostają hipotezami do sprawdzenia. |
+| Pierwszy przykład wymagań i traceability | [Karta wznowienia](requirements/resume-card/requirements.md): 7 wymagań draft, 11 definicji scenariuszy, dane i protokół UX. Brak implementacji i wykonanych testów produktu; format raportu do oceny. |
 | Odtwarzalność | Dostępne źródła, wyniki, ślady błędów i instrukcje. Starsze wersje zachowane. |
 
-## Co jeszcze przed nami
+## Roadmapa realizacji — małe fragmenty od potrzeby do dowodu
 
-| Etap | Konkretna pozostała praca | Warunek zakończenia |
-| --- | --- | --- |
-| Badanie procesu przed rdzeniem | Powrót po gorszym tygodniu i opracowanie jednej notatki na prostym prototypie; następnie krótka próba codzienna. Możliwe obok weryfikacji technicznej. | Obserwacje wysiłku, liczby decyzji, odzyskania kontekstu i zachowania ważnych zobowiązań; decyzja, które mechanizmy zachować lub uprościć. Badania jeszcze nie wykonano. |
-| 1. Semantyka blokad — wykonany model v0.9 | Ograniczone odnowienie i jego sprawdzenia są wykonane. Parametry i prognozowanie przyszłych reakcji nadal wymagają oceny w etapach 2–3. | Osiągnięto wykonywalne przejścia i ograniczone sprawdzenia W5/W6 bez zerowania historii; nie jest to pełny dowód procesu. |
-| 2. Domknięcie polityki administracji i konfliktów | Wykonane modele i tabela polityki. Pozostaje wybór P1–P3 oraz granic Q/planu; propozycja pierwszego rdzenia jest zapisana, ale niezatwierdzona. | Rozdzielenie i ograniczone testy wykonane. Zakończenie wymaga jeszcze jawnego wyboru polityki oraz sprawdzenia zmian wynikających z wyboru. |
-| 3. Weryfikacja przed rdzeniem produktu | [Plan pierwszego niezależnego sprawdzenia gotowy](gtd-plan-niezaleznej-weryfikacji-v1.md): pojedyncze sprawy i kolejka. Pozostają wykonanie odrębnym narzędziem, parametry docelowe i dalsze luki W1–W8. | Jawny raport, co jest gwarantowane, pod jakimi założeniami i co pozostaje ryzykiem. Sam wzrost liczby scenariuszy nie zamyka etapu. |
-| 4. Rdzeń aplikacji | Model danych i wykonywalne operacje produktu, walidacja, testy integracyjne. | Działający rdzeń realizujący zaakceptowaną specyfikację. Obecne skrypty weryfikacyjne nie są tym rdzeniem. |
-| 5. Trwały zapis i korekty | Zachowanie historii, poprawki faktów z audytem, transakcje, restart/odtwarzanie, czas rzeczywisty i kalendarz. | Sprawdzone zachowanie przy awarii, ponowieniu operacji i korekcie danych. Specyfikację tego etapu należy przygotować przed jego implementacją. |
-| 6. Interfejs | Cele, projekty, działania, plan, rejestracja wyników, jedna sprawa na cel, przeglądy i raport wersji. | Użytkownik przechodzi codzienny proces bez znajomości szczegółów modelu. |
-| 7. Pilotaż jednej osoby | Użycie w realnym tygodniu pracy, pomiar kosztu obsługi, korekta uciążliwych reguł i zachowania przy zakłóceniach. | Ocena przydatności i decyzja, czy v1 nadaje się do regularnego używania. |
+Plan zapisany na polecenie użytkownika z 2026-09-15. Pierwszym fragmentem jest karta wznowienia N05/H03. Nie trzeba opisywać całego produktu ani budować rozbudowanego raportowania przed sprawdzeniem tego fragmentu.
 
-Etapy rdzenia i zapisu będą wymagały wspólnego projektu danych; tabela pokazuje zakres, nie obietnicę ścisłego rozdzielenia prac. Integracje i wykonywanie działań przez agentów pozostają poza zatwierdzoną v1.
+| Etap | Praca i rezultat | Warunek zakończenia | Stan |
+| --- | --- | --- | --- |
+| R1. Przegląd pierwszego przykładu | Ocena 7 wymagań, przypadków granicznych i kosztu utrzymywania danych; minimalna karta do próby. [Przegląd](requirements/resume-card/review.md). | Jednoznaczny minimalny wariant po przeglądzie z użytkownikiem; rozbieżności zapisane i wymagania zaktualizowane, jeśli potrzebne. | Rozpoczęty. Analiza dokumentów wykonana; przegląd na rzeczywistej notatce oczekuje na materiał użytkownika. |
+| R2. Próba na prostym prototypie | Jedna rzeczywista sprawa po przerwie, obserwacja odzyskania sensu, stanu i pierwszego kroku według UX-RESUME-001. | Zapisane obserwacje i decyzja: zachować, uprościć lub zmienić wariant. Przegląd ekspercki nie zastępuje tej próby. | Plan gotowy; not_run. |
+| R3. Wybór formatu wymagań i traceability | Porównanie kilku podejść na tej samej karcie: powiązania, rewizje, czytelność, raport. Próba zmiany wymagania i wskazania dowodów wymagających ponownego sprawdzenia. | Wybrany format i mały przykładowy raport pokazujący także brak testów. | Do wykonania po R1–R2; można wcześniej zebrać kandydatów, bez budowania docelowego narzędzia. |
+| R4. Pierwsza implementacja karty | Odczyt kontekstu, braki, dawna wersja, ochrona stanu; automatyzacja odpowiednich scenariuszy. | Działający fragment i wyniki testów powiązane z rewizjami wymagań oraz wersją kodu. | Nierozpoczęty. Pierwszy odczyt/prototyp nie jest pełnym rdzeniem GTD. |
+| R5. Pierwszy automatyczny raport | Połączenie rejestru z rzeczywistymi wynikami; próby błędnych i brakujących powiązań. | Raport rozróżnia test opisany, wykonany, nieudany, pominięty i nieaktualny; nie utożsamia powiązania z pełnym pokryciem. | Nierozpoczęty. |
+| R6. Krótki pilotaż karty | Rzeczywiste powroty do pracy i pomiar wysiłku zapisywania kontekstu. | Ocena korzyści wobec kosztu utrzymania; zapis ograniczeń i decyzja o dalszym rozwoju. | Nierozpoczęty; wymaga realnych powrotów użytkownika. |
+| R7. Kolejne fragmenty produktu | Opracowanie jednej notatki, powrót po przerwie, widoczność domknięcia projektu. Dla każdego powtórzenie drogi potrzeba → wymagania → implementacja → testy → próba użytkowa. | Każdy wybrany fragment ma uzasadnienie, sprawdzone zachowanie i wynik walidacji. | Kolejność do oceny po pierwszym pilotażu; nie jest obietnicą wdrożenia wszystkich hipotez. |
 
-## Aktualna bramka
+## Osobny tor poprawności i pozostałe zobowiązania projektu
 
-**Nie rozpoczęto implementacji produktu.** Istnieje wspólny model z ograniczonymi wynikami, ale nie pełny dowód procesu. Nie ma wyniku niezależnego model checkera ani dowodu dla produkcyjnych 336 slotów. Nie wszystkie D1–D5 i parametry są zatwierdzone; akceptacja U1–U7 dotyczy ich określonych fragmentów.
+Nowy porządek pracy nie usuwa wcześniejszych luk. Badania użytkowe można prowadzić bez czekania na pełny model checker. Fragment odczytu można sprawdzać bez implementowania wszystkich operacji zmiany zobowiązań.
 
-Nie podajemy procentu ukończenia: zbudowany model i przyszła aplikacja mają różny zakres, a czas implementacji nie został oszacowany.
+| Obszar | Pozostała praca / bramka |
+| --- | --- |
+| Polityka administracji | Wybór P1–P3 i granic zmian Q/planu; ocena kosztu poznawczego obok liczby ADMIN. Przegląd polityki jest wykonany, wybory nadal otwarte. |
+| Niezależna weryfikacja | [Odrębny model kolejki N1–N8](gtd-plan-niezaleznej-weryfikacji-v1.md), narzędzie, logi i kontrprzykłady. Nie jest dowodem użyteczności karty. |
+| Parametry i W1–W8 | Parametry docelowe, pozostałe własności i granice gwarancji; brak dowodu dla 336 slotów. Wykonane v0.9/v0.10 pozostają modelami ograniczonymi. |
+| Rdzeń operacji produktu | Dane, walidacja i integracja zaakceptowanych operacji. Przed implementacją operacji zmieniającej zobowiązania należy rozstrzygnąć właściwą politykę i wymagania; samo R4 nie zamyka tej bramki. |
+| Trwały zapis i korekty | Projekt audytu faktów, transakcji, ponowień, restartu, czasu i kalendarza przed implementacją zapisu. Pilot z pamięcią ulotną wymaga jawnego ograniczenia; nie udajemy trwałego produktu. |
+| Pełny interfejs i pilotaż GTD | Po zebraniu fragmentów sprawdzić cały codzienny proces. Sukces pilotażu karty nie oznacza gotowości całej v1. |
 
-**Najbliższy krok techniczny:** wykonać plan niezależnej weryfikacji uzgodnionej semantyki pojedynczych spraw i wyboru kolejki (N1–N8), z odrębnym zapisem przejść i narzędziem. Nie zależy to od wyboru nowych rekomendacji P1–P3. Równolegle do dalszej pracy technicznej pozostaje decyzja produktowa o kosztach i operacjach łączonych; nie uznajemy jej za podjętą przez samo polecenie przygotowania analizy.
+Integracje i wykonywanie działań przez agentów pozostają poza zatwierdzoną v1. Nie wyznaczono dat zakończenia całej aplikacji; oszacowanie kolejnego fragmentu oprzemy na koszcie pierwszej implementacji.
 
-**Najbliższy krok badawczy:** sprawdzić powrót po przerwie i przygotowanie jednego wykonalnego działania na rzeczywistej notatce użytkownika, zgodnie z [rozpoznaniem potrzeb](gtd-potrzeby-uzytkownika-adhd-v1.md). Nie odkładać tego do gotowego interfejsu. Wynik ma pomóc ograniczyć koszt procesu; niezależny model checker nadal sprawdza inny aspekt — poprawność reguł.
+## Zasady planowania i raportowania
+
+Roadmapa opisuje potrzeby, fragmenty, zależności i warunki zakończenia. [Plan bieżącej karty](requirements/resume-card/review.md) opisuje konkretne zadania i brakujące dowody. Nie podajemy procentu ukończenia całego projektu.
+
+Pierwszy raport traceability ma odpowiedzieć: skąd pochodzi wymaganie, czy jest przyjęte, jakie AC/testy je sprawdzają, co wykonano dla jakiej wersji oraz czy mamy obserwację przydatności. Status akceptacji, implementacji, weryfikacji i walidacji jest oddzielny.
+
+**Bieżące zadanie: R1 — przegląd minimalnej karty na konkretnym przypadku.** Analiza dokumentów i syntetyczny przykład są zapisane; odpowiedź użytkownika jest potrzebna do części dotyczącej jego rzeczywistej pracy. Nie jest potrzebna ponowna zgoda na sam przegląd. Potem R2 — próba, R3 — wybór formatu; raportowanie ma obsłużyć pierwszy fragment, nie stać się osobnym rozbudowanym produktem.

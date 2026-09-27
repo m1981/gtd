@@ -1,7 +1,39 @@
 # START TUTAJ — przekazanie projektu GTD
 Data przygotowania: 2026-09-14.
 
-## Aktualny stan — potrzeby użytkownika w kontekście ADHD, 2026-09-15
+## Aktualny stan — roadmapa realizacji i przegląd karty, 2026-09-15
+
+Zapisano [roadmapę R1–R7](ROADMAP.md): przegląd → próba → wybór formatu →
+implementacja → raport → pilotaż → kolejne fragmenty. Niezależna weryfikacja reguł
+pozostaje osobnym torem. Nie rozpoczęto implementacji ani badań użytkowych.
+
+Wykonano [analityczną część pierwszego zadania R1](requirements/resume-card/review.md):
+przegląd 7 wymagań, minimalny wariant karty oraz przykład pełnych i brakujących danych.
+Wskazano m.in. koszt pokazywania identyfikatorów oraz niejasną regułę pustej najnowszej
+notatki. Dotychczasowe wymagania i scenariusze zachowano; propozycje zmian są jawne.
+
+Użytkownik został poproszony o jedną rzeczywistą notatkę, bez jej porządkowania.
+Przegląd z użytkownikiem oczekuje na ten materiał. Następnie ustalić minimalny wariant,
+zaktualizować odpowiednie rewizje i scenariusze, przeprowadzić próbę R2 i ocenić format
+traceability. Nie oznaczać przeglądu dokumentów jako testu programu lub badania UX.
+
+## Historia — pierwszy przykład wymagań karty wznowienia, 2026-09-15
+
+Przygotowano [N05 → H03 → wymagania → kryteria → scenariusze](requirements/resume-card/requirements.md):
+7 wymagań w rewizji 1, 11 definicji scenariuszy, syntetyczne dane oraz plan badania
+UX-RESUME-001. Jest to kompletny materiał do przeglądu formatu, ze statusem draft.
+Karta służy odczytowi kontekstu; nie wznawia zawieszonego zobowiązania.
+
+Nie ma implementacji karty ani kroków automatyzacji scenariuszy. Testy produktu
+i badanie użytkowe mają status not_run. Macierz jest ręczna; format docelowy
+traceability i generator raportu wybierzemy po przeglądzie tego przykładu.
+
+Najbliższy krok: ocenić precyzję i użyteczność przykładu, a następnie porównać formaty
+rejestru i mechanizmy automatycznego raportowania. Osobno pozostają próba karty
+z użytkownikiem i niezależna weryfikacja kolejki. Nie zmieniono U1–U7 ani P1–P3.
+Najnowszy model pozostaje v0.10. Kod i scenariusze pisz po angielsku.
+
+## Historia — potrzeby użytkownika w kontekście ADHD, 2026-09-15
 
 Zapisano [wstępne rozpoznanie doświadczeń i potrzeb](gtd-potrzeby-uzytkownika-adhd-v1.md),
 zaakceptowane przez użytkownika jako trafny punkt wyjścia. Użytkownik potwierdził
