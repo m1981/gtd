@@ -1,7 +1,31 @@
 # START TUTAJ — przekazanie projektu GTD
 Data przygotowania: 2026-09-14.
 
-## Aktualny stan — roadmapa realizacji i przegląd karty, 2026-09-15
+## Mapa modelu do przeglądu — 2026-09-29
+
+[Diagramy Mermaid obecnego modelu](architecture/model/README.md) pokazują całość,
+stany celu, przydziały i kolejkę oraz brakujący pełny proces przeglądów GTD.
+Legenda oddziela mechanizmy modeli od specyfikacji produktu i nowych propozycji.
+Przeglądy nie są zastąpione przez kolejkę wyjątków. Sesje, porcje i wznawianie
+przeglądu pozostają do doprecyzowania; nie wdrożono ich tym zapisem.
+
+## Aktualny stan — szkic architektury karty, 2026-09-27
+
+Przygotowano [struktury JSON i architekturę Mermaid](architecture/resume-card/README.md):
+dane źródłowe, model widoku, odczyt przez port repozytorium i czysta projekcja.
+Przykład pochodzi z rozmowy o wyjeździe: nieznany budżet, 6 dzieci i 4 dorosłych.
+Proponowany następny krok pozostaje propozycją; cel i projekt nie są automatycznie tworzone.
+
+Użytkownik potwierdził, że z przedstawionej karty wiedziałby, do czego wrócić.
+To deklaracja zrozumiałości po rozmowie z pomocą, nie wynik powrotu po rzeczywistej
+przerwie. Szczegóły i granice zapisano przy architekturze. Wcześniejszy zapis
+oczekiwania na pierwszą notatkę jest historyczny.
+
+Schemat jest propozycją techniczną; nie ma implementacji karty ani formalnego
+walidatora JSON Schema. Rozszerzenia dotyczące pomysłu bez celu i pochodzenia kroku
+wymagają jawnej aktualizacji wymagań przed implementacją. Kod i klucze JSON po angielsku.
+
+## Historia — roadmapa realizacji i przegląd karty, 2026-09-15
 
 Zapisano [roadmapę R1–R7](ROADMAP.md): przegląd → próba → wybór formatu →
 implementacja → raport → pilotaż → kolejne fragmenty. Niezależna weryfikacja reguł

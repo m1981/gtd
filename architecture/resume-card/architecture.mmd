@@ -1,0 +1,20 @@
+flowchart LR
+    User[User] --> UI[Resume card UI]
+    UI -->|Read request: action ID| Query[Get resume card]
+    Query -->|Load one consistent snapshot| Repo[Read-only repository port]
+    Repo --> Adapter[JSON snapshot adapter]
+    Adapter --> Store[(Versioned JSON file)]
+    Repo -. Future implementation .-> DB[(Relational database)]
+    Query --> Projection[Pure card projection]
+    Projection -->|Card view DTO| UI
+    Projection --> Rules[Latest note / missing data / context checks]
+
+    subgraph Verification[Verification and traceability]
+        Req[Requirements and acceptance criteria] --> Tests[Unit / integration / UI tests]
+        Tests -. Exercise .-> Projection
+        Tests -. Exercise .-> UI
+        Tests --> Results[Test results with commit and requirement revision]
+        Results --> Report[Traceability report]
+        UX[User study observations] --> Report
+        Req --> Report
+    end

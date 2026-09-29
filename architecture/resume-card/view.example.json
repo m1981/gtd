@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1",
+  "source_snapshot_id": "snapshot-001",
+  "action": {
+    "id": "action-001",
+    "revision": 1,
+    "kind": "idea",
+    "title": "Harry Potter trip with children"
+  },
+  "purpose": {
+    "text": "Estimate the trip budget to determine how much money to save.",
+    "source": "user_conversation"
+  },
+  "project": null,
+  "goal": null,
+  "last_note": {
+    "id": 1,
+    "text": "The idea is to save for a trip with children to a Harry Potter attraction near London. The budget is unknown. Estimate for 6 children and 4 adults.",
+    "recorded_at": "2026-09-27T18:32:30Z",
+    "context_status": "unresolved"
+  },
+  "next_step": {
+    "id": "step-001",
+    "text": "Estimate admission costs for 6 children and 4 adults.",
+    "state": "proposed",
+    "context_status": "unresolved"
+  },
+  "resources": [],
+  "missing_fields": [
+    "project",
+    "goal",
+    "resources"
+  ],
+  "permissions": {
+    "read_only": true,
+    "authorizes_work": false,
+    "authorizes_goal_activation": false
+  }
+}

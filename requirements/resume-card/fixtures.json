@@ -1,0 +1,298 @@
+{
+  "fixture_id": "FIX-RESUME-001",
+  "revision": 1,
+  "synthetic": true,
+  "clock": "2026-09-15T10:00:00Z",
+  "goals": [
+    {
+      "id": "G1",
+      "name": "Recover important files after device failure",
+      "version": 2,
+      "status": "ready"
+    },
+    {
+      "id": "G2",
+      "name": "Protect shared documents",
+      "version": 2,
+      "status": "ready"
+    }
+  ],
+  "projects": [
+    {
+      "id": "P1",
+      "name": "Set up laptop backup",
+      "goal_id": "G1",
+      "goal_contribution": "A tested backup provides a recovery path for important files."
+    },
+    {
+      "id": "P2",
+      "name": "Set up shared backup",
+      "goal_id": "G2",
+      "goal_contribution": "Shared documents need an independent recoverable copy."
+    }
+  ],
+  "actions": [
+    {
+      "id": "A1",
+      "name": "Compare backup options",
+      "project_id": "P1",
+      "next_step": {
+        "text": "Open the comparison and check the restore procedure for option B.",
+        "context": {
+          "project_id": "P1",
+          "goal_id": "G1",
+          "goal_version": 2
+        }
+      },
+      "materials": [
+        {
+          "label": "Comparison",
+          "address": "https://example.invalid/comparison"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "name": "Check shared storage",
+      "project_id": "P2",
+      "next_step": null,
+      "materials": []
+    }
+  ],
+  "notes": [
+    {
+      "id": 10,
+      "action_id": "A1",
+      "recorded_at": "2026-09-07T10:00:00Z",
+      "text": "Collected two backup options.",
+      "context": {
+        "project_id": "P1",
+        "goal_id": "G1",
+        "goal_version": 2
+      }
+    },
+    {
+      "id": 20,
+      "action_id": "A1",
+      "recorded_at": "2026-09-08T10:00:00Z",
+      "text": "Compared prices; restore procedure for option B remains unchecked.",
+      "context": {
+        "project_id": "P1",
+        "goal_id": "G1",
+        "goal_version": 2
+      }
+    },
+    {
+      "id": 30,
+      "action_id": "A2",
+      "recorded_at": "2026-09-09T10:00:00Z",
+      "text": "This note belongs to another action.",
+      "context": {
+        "project_id": "P2",
+        "goal_id": "G2",
+        "goal_version": 2
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "id": "J1",
+      "goal_id": "G1",
+      "due": "2026-09-10T10:00:00Z",
+      "status": "open",
+      "quota": 1,
+      "completed": 0
+    }
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "goal_id": "G1",
+      "status": "open",
+      "due": "2026-09-12T10:00:00Z",
+      "causes": [
+        "overdue_work"
+      ]
+    }
+  ],
+  "inbox": [
+    {
+      "id": "I1",
+      "text": "Unprocessed note 1"
+    },
+    {
+      "id": "I2",
+      "text": "Unprocessed note 2"
+    },
+    {
+      "id": "I3",
+      "text": "Unprocessed note 3"
+    },
+    {
+      "id": "I4",
+      "text": "Unprocessed note 4"
+    },
+    {
+      "id": "I5",
+      "text": "Unprocessed note 5"
+    },
+    {
+      "id": "I6",
+      "text": "Unprocessed note 6"
+    },
+    {
+      "id": "I7",
+      "text": "Unprocessed note 7"
+    },
+    {
+      "id": "I8",
+      "text": "Unprocessed note 8"
+    },
+    {
+      "id": "I9",
+      "text": "Unprocessed note 9"
+    },
+    {
+      "id": "I10",
+      "text": "Unprocessed note 10"
+    },
+    {
+      "id": "I11",
+      "text": "Unprocessed note 11"
+    },
+    {
+      "id": "I12",
+      "text": "Unprocessed note 12"
+    },
+    {
+      "id": "I13",
+      "text": "Unprocessed note 13"
+    },
+    {
+      "id": "I14",
+      "text": "Unprocessed note 14"
+    },
+    {
+      "id": "I15",
+      "text": "Unprocessed note 15"
+    },
+    {
+      "id": "I16",
+      "text": "Unprocessed note 16"
+    },
+    {
+      "id": "I17",
+      "text": "Unprocessed note 17"
+    },
+    {
+      "id": "I18",
+      "text": "Unprocessed note 18"
+    },
+    {
+      "id": "I19",
+      "text": "Unprocessed note 19"
+    },
+    {
+      "id": "I20",
+      "text": "Unprocessed note 20"
+    },
+    {
+      "id": "I21",
+      "text": "Unprocessed note 21"
+    },
+    {
+      "id": "I22",
+      "text": "Unprocessed note 22"
+    },
+    {
+      "id": "I23",
+      "text": "Unprocessed note 23"
+    },
+    {
+      "id": "I24",
+      "text": "Unprocessed note 24"
+    },
+    {
+      "id": "I25",
+      "text": "Unprocessed note 25"
+    },
+    {
+      "id": "I26",
+      "text": "Unprocessed note 26"
+    },
+    {
+      "id": "I27",
+      "text": "Unprocessed note 27"
+    },
+    {
+      "id": "I28",
+      "text": "Unprocessed note 28"
+    },
+    {
+      "id": "I29",
+      "text": "Unprocessed note 29"
+    },
+    {
+      "id": "I30",
+      "text": "Unprocessed note 30"
+    },
+    {
+      "id": "I31",
+      "text": "Unprocessed note 31"
+    },
+    {
+      "id": "I32",
+      "text": "Unprocessed note 32"
+    },
+    {
+      "id": "I33",
+      "text": "Unprocessed note 33"
+    },
+    {
+      "id": "I34",
+      "text": "Unprocessed note 34"
+    },
+    {
+      "id": "I35",
+      "text": "Unprocessed note 35"
+    },
+    {
+      "id": "I36",
+      "text": "Unprocessed note 36"
+    },
+    {
+      "id": "I37",
+      "text": "Unprocessed note 37"
+    },
+    {
+      "id": "I38",
+      "text": "Unprocessed note 38"
+    },
+    {
+      "id": "I39",
+      "text": "Unprocessed note 39"
+    },
+    {
+      "id": "I40",
+      "text": "Unprocessed note 40"
+    }
+  ],
+  "history": [
+    {
+      "kind": "job_created",
+      "job_id": "J1"
+    }
+  ],
+  "breaches": [
+    {
+      "kind": "job_overdue",
+      "job_id": "J1",
+      "due": "2026-09-10T10:00:00Z"
+    }
+  ],
+  "plan": [],
+  "criteria": [],
+  "work": [],
+  "progress": [],
+  "achievements": []
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "0.1",
+  "snapshot_id": "snapshot-001",
+  "captured_at": "2026-09-27T18:32:30Z",
+  "goals": [],
+  "goal_versions": [],
+  "projects": [],
+  "actions": [
+    {
+      "id": "action-001",
+      "revision": 1,
+      "kind": "idea",
+      "title": "Harry Potter trip with children",
+      "original_text": "Harry Potter Wotford",
+      "project_id": null,
+      "purpose": "Estimate the trip budget to determine how much money to save.",
+      "source": "user_conversation"
+    }
+  ],
+  "context_notes": [
+    {
+      "id": 1,
+      "action_id": "action-001",
+      "recorded_at": "2026-09-27T18:32:30Z",
+      "event_date": null,
+      "context": {
+        "project_id": null,
+        "goal_id": null,
+        "goal_version": null
+      },
+      "text": "The idea is to save for a trip with children to a Harry Potter attraction near London. The budget is unknown. Estimate for 6 children and 4 adults.",
+      "source": "conversation_summary"
+    }
+  ],
+  "next_steps": [
+    {
+      "id": "step-001",
+      "action_id": "action-001",
+      "recorded_at": "2026-09-27T18:32:30Z",
+      "context": {
+        "project_id": null,
+        "goal_id": null,
+        "goal_version": null
+      },
+      "text": "Estimate admission costs for 6 children and 4 adults.",
+      "state": "proposed",
+      "source": "assistant_suggestion",
+      "accepted_at": null
+    }
+  ],
+  "resources": [],
+  "facts": [
+    {
+      "id": "fact-001",
+      "action_id": "action-001",
+      "key": "child_count",
+      "value": 6,
+      "state": "user_stated"
+    },
+    {
+      "id": "fact-002",
+      "action_id": "action-001",
+      "key": "adult_count",
+      "value": 4,
+      "state": "user_stated"
+    },
+    {
+      "id": "fact-003",
+      "action_id": "action-001",
+      "key": "trip_budget",
+      "value": null,
+      "state": "unknown"
+    }
+  ]
+}
