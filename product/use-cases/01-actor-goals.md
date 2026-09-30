@@ -85,8 +85,8 @@ Pozycje poza zakresem SC-04, SC-06, SC-09, SC-16, SC-17, SC-18, SC-19 i SC-20 ni
 
 ## Kolejność dalszego opracowania
 
-1. Napisać krótkie opisy wszystkich dziesięciu przypadków: sytuacja wejściowa, zasadnicza interakcja i wynik. Pozwoli to sprawdzić granice UC-02, UC-03, UC-06 i UC-08, zanim powstaną szczegółowe specyfikacje.
-2. Rozwinąć UC-01 jako pierwszy pełny przypadek: wyzwalacz, warunki wstępne, gwarancje, scenariusz główny oraz rozszerzenia, w tym błąd zapisu i ponowienie. To pierwszy fragment A proponowanej kolejności dostarczania.
+1. Wykonano: [krótkie opisy dziesięciu przypadków](02-use-case-briefs.md) przedstawiają sytuację wejściową, zasadniczą interakcję i wynik, z zachowaniem granic UC-02, UC-03, UC-06 i UC-08.
+2. Wykonano: [pełny UC-01](UC-01-capture-thought.md) opisuje wyzwalacz, warunki wstępne, gwarancje, scenariusz i rozszerzenia oraz kryteria akceptacji z planem testów. To specyfikacja pierwszego fragmentu A, jeszcze bez implementacji.
 3. W tym samym etapie A dopracować UC-09 i UC-10 przed użyciem na jedynym egzemplarzu danych. Następnie UC-02 i potrzebną część UC-03 (etap B), UC-04 (C), UC-05 i UC-06 (D). UC-07 i UC-08 dostarczać wraz z obsługiwanymi zapisami, nie dopiero po pilotażu.
 4. Dla szczegółowych przypadków dopisać kryteria akceptacji i powiązania z testami. Weryfikację techniczną oddzielić od próby użytkowej całego cyklu A–D.
 

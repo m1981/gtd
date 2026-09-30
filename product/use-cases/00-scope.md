@@ -80,7 +80,7 @@ To zasady do rozwinięcia jako warunki i gwarancje konkretnych przypadków, nie 
 
 Nie wybieramy ekranów, języka programowania, silnika bazy, dostawcy AI ani wielkości porcji przeglądu. Pomysły techniczne z [pierwszego produktu](../first-product.md) pozostają propozycjami. Wymagania funkcjonalne opisujemy poprzez cel aktora i obserwowalną odpowiedź systemu.
 
-Lista **aktor → cel → priorytet** została zapisana w [katalogu celów](01-actor-goals.md), ograniczonym do tematów „W”. Następny krok to krótkie opisy przypadków, a dopiero dla wybranego pierwszego przepływu: wyzwalacz, warunki wstępne, minimalne gwarancje, gwarancja sukcesu, scenariusz główny i rozszerzenia. Nie przenosimy automatycznie wszystkich eksperymentalnych REQ do tej listy.
+Lista **aktor → cel → priorytet** została zapisana w [katalogu celów](01-actor-goals.md), ograniczonym do tematów „W”. Powstały również [krótkie opisy przypadków](02-use-case-briefs.md). Zapisano [pełny UC-01](UC-01-capture-thought.md): wyzwalacz, warunki wstępne, gwarancje, scenariusz główny, rozszerzenia i kryteria akceptacji. Nie przenosimy automatycznie wszystkich eksperymentalnych REQ do tej listy.
 
 ## Podstawa metody i projektu
 
